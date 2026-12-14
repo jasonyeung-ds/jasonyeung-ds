@@ -18,7 +18,7 @@ Computer Science graduate (UAFS, Dec 2026, Minor in Mathematics) who connects mo
 
 ### 🚀 Projects
 
-**[ScanShare]**, senior capstone (backend & integration lead)
+**ScanShare**, senior capstone (backend & integration lead)
 iOS app that recognizes campus landmarks with computer vision and GPS, so students can share videos tied to a place. I built the transformer head on our CNN (99.3% accuracy on 402 held-out test images), containerized the stack with Docker Compose, and built most of the React Native frontend.
 *React Native · TypeScript · FastAPI · PyTorch · PostgreSQL · Docker*
 
