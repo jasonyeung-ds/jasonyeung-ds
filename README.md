@@ -30,4 +30,4 @@ Local-first desktop app for tracking credit card balances and due dates, with Pl
 TV watchlist with recommendations ranked from the shows you watch and plan to watch.
 *React · Vite · TypeScript · TMDB API*
 
-🔗 [LinkedIn](https://www.linkedin.com/in/jason-yeung-b6131b26a)
+🔗 [LinkedIn](www.linkedin.com/in/jasonvyeung)
